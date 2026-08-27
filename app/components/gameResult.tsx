@@ -23,7 +23,6 @@ export function GameResult({
     const hasResult = result !== null && number !== null;
 
     const getResultMessage = () => {
-        console.log("hasResult ", hasResult, "        isSuccess ", isSuccess);
         if (!hasResult) {
             return "";
         }
